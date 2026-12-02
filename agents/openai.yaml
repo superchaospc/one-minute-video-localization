@@ -1,0 +1,4 @@
+interface:
+  display_name: "1分钟以内短视频处理方案"
+  short_description: "Localize short clips with English dubs and location sound"
+  default_prompt: "Use $one-minute-video-localization to turn this short Chinese video into an English version while keeping the original shots and location sound."
