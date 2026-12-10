@@ -2,7 +2,7 @@
 name: one-minute-video-localization
 description: Localize a Chinese short video of up to 60 seconds into English while preserving its shots, runtime, and location sound. Use for 一分钟以内短视频处理方案、1分钟以内短视频处理方案 or requests like 胡萝卜炖鸡那种英文版 with shot-timed narration and replacement hard subtitles.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # One-Minute Video Localization
@@ -32,4 +32,4 @@ Start with the source clip or an accessible link and deliver an English MP4. Kee
 - Preserve source framing, orientation, playback speed and every frame. The chicken episode is vertical 1080×1920. Use the approved captioned video stream with FFmpeg stream copy for an audio-only revision. Mux audio to the measured video end and check the audio start, last spoken word and tail.
 - Run [check_timeline.py](scripts/check_timeline.py) on source and final. For an audio-only pass, additionally compare video packet hashes against the approved captioned master. A matching timeline alone cannot detect substituted pictures.
 - Inspect first and last frames, every subtitle transition and the areas repaired in motion. Compare the final English transcript with the cue sheet. Listen to the first and last words and adjacent silence of each cue in the final MP4. Check the full mix at normal listening volume.
-- Deliver the checked MP4 in the requested folder. In Wayne's setup use the configured delivery volume and episode folder, verify the copied file, then reveal that exact file in Finder with `open -R`. Provide its path and any specific visual or audio exception.
+- Deliver the checked **final-version** MP4 (and companion final delivery files only; keep intermediate workspace stems and caches on the production host) in the requested episode folder. In Wayne's two-Mac setup, store an identical SHA-256-verified copy of the final delivery folder on both Macs' external delivery drives (if one drive is unmounted, deliver to the mounted drive first and report the pending mirror), then reveal that exact file in Finder with `open -R`. Provide its path and any specific visual or audio exception.
