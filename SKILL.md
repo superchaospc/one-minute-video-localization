@@ -2,7 +2,7 @@
 name: one-minute-video-localization
 description: Localize a Chinese short video of up to 60 seconds into English while preserving its shots, runtime, and location sound. Use for 一分钟以内短视频处理方案、1分钟以内短视频处理方案 or requests like 胡萝卜炖鸡那种英文版 with shot-timed narration and replacement hard subtitles.
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
 ---
 
 # One-Minute Video Localization
@@ -13,7 +13,7 @@ Start with the source clip or an accessible link and deliver an English MP4. Kee
 
 1. Retrieve the best available original with authorized access, or use the supplied file. Probe the video stream for dimensions, rotation, presentation timestamps, frame count and last-frame end time. For sources over 60 seconds, follow any user-specified edit or ask which excerpt they want before shortening. A change to audio or text alone never requires cutting footage.
 2. Watch the shots with sound. Compare Chinese speech recognition, on-screen Chinese text and visible actions. Record cue start/end, action, Chinese meaning, speakable English and the old subtitle region. Keep timing on the source presentation clock, including variable frame rates. The spoken words and original written captions may differ. Resolve discrepancies against context.
-3. Write short, idiomatic lines. Preserve named actions, ingredients, quantities and durations. Fit each line to its action; an opening line goes inside the existing opening shot. Shorten the translation before speeding up delivery. Keep the source cut points through the last frame.
+3. Write short, idiomatic lines. Preserve named actions, ingredients, quantities and durations. Convert any RMB prices into rounded whole US dollars (e.g., `about seven dollars` rather than `yuan` or `RMB`). Fit each line to its action; an opening line goes inside the existing opening shot. Shorten the translation before speeding up delivery. Keep the source cut points through the last frame.
 
 ## Replace the hard subtitles and record the English
 
